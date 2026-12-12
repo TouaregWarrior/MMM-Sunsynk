@@ -5,8 +5,7 @@ A read-only solar, battery and household energy monitoring module for [MagicMirr
 ## Example
 
 **Compact mode**
-
-![MMM-Sunsynk compact mode](MMM-Sunsynk.png)
+![screenshot](MMM-Sunsynk.png)
 
 **Detailed mode**
 
