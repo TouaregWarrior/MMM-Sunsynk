@@ -1,0 +1,28 @@
+{
+  "name": "mmm-sunsynk",
+  "version": "1.0.0",
+  "description": "Display Sunsynk solar, battery and household energy flow on MagicMirror\u00b2.",
+  "author": "TouaregWarrior",
+  "keywords": [
+    "sunsynk",
+    "solar",
+    "battery",
+    "energy"
+  ],
+  "license": "MIT",
+  "main": "MMM-Sunsynk.js",
+  "scripts": {
+    "test": "node --check MMM-Sunsynk.js && node --check node_helper.js && node --check daily.js && node --test daily.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TouaregWarrior/MMM-Sunsynk.git"
+  },
+  "homepage": "https://github.com/TouaregWarrior/MMM-Sunsynk",
+  "bugs": {
+    "url": "https://github.com/TouaregWarrior/MMM-Sunsynk/issues"
+  }
+}
