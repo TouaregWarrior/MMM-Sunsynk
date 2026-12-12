@@ -152,11 +152,11 @@ Set your own plant ID if you have multiple plants, and your battery capacity in 
 | `reverseBattery` | false | Reverse battery sign convention if needed |
 | `reverseGrid` | false | Reverse grid sign convention if needed |
 | **General Display Settings** | | |
-| `header` | `"Sunsynk Energy Flow"` | Custom title; empty string hides the entire header. |
+| `header` | `"Sunsynk Energy Flow"` | Custom native header title; empty string hides the title. A module-level `header` takes precedence. |
 | `width` | 350px | Diagram width |
 | `displayMode` | detailed | detailed, compact or flow (diagram only) |
 | `useColour` | true | Colour-coded flows or monochrome |
-| `showUpdateTime` | true | Last successful fetch time, not measurement time |
+| `showUpdateTime` | true | Last successful fetch time, not measurement time (HH:mm:ss). |
 | **Daily Statistics** | | |
 | `showConsumptionBreakdown` | true | Daily consumption and source split when available |
 | `showDailySummary` | true | Generated, imported and exported totals |

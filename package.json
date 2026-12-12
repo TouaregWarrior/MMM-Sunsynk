@@ -1,6 +1,6 @@
 {
   "name": "mmm-sunsynk",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Display Sunsynk solar, battery and household energy flow on MagicMirror\u00b2.",
   "author": "TouaregWarrior",
   "keywords": [
